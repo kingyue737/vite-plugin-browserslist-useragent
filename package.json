@@ -46,7 +46,7 @@
   },
   "dependencies": {
     "browserslist": "^4.28.1",
-    "browserslist-useragent-regexp": "^4.1.3"
+    "browserslist-useragent-regexp": "^5.0.1"
   },
   "devDependencies": {
     "bumpp": "^12.0.0",
