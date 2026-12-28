@@ -6,6 +6,9 @@
   "author": "Yue JIN <yuejin13@fudan.edu.cn>",
   "packageManager": "pnpm@12.31.0",
   "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
   "keywords": [
     "browserslist",
     "regexp",
@@ -40,7 +43,7 @@
     "url": "https://github.com/kingyue737/vite-plugin-browserslist-useragent/issues"
   },
   "scripts": {
-    "build": "tsup src/index.ts --dts --format esm",
+    "build": "tsc",
     "release": "bumpp --execute=\"pnpm changelog\" --commit \"🔖 Release v\" --push --tag --all",
     "changelog": "gitmoji-changelog"
   },
@@ -49,11 +52,11 @@
     "browserslist-useragent-regexp": "^5.0.1"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "bumpp": "^12.3.0",
     "gitmoji-changelog": "^2.3.0",
     "prettier": "^3.10.3",
     "releaselog": "^8.1.0",
-    "tsup": "^9.0.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
   },

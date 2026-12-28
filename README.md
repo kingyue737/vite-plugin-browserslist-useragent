@@ -6,6 +6,8 @@
 
 A vite plugin wrapping [browserslist-useragent-regexp](https://github.com/browserslist/browserslist-useragent-regexp) which provides utility RegExps compiled by [browserslist query](https://github.com/browserslist/browserslist#queries) to test browser useragent.
 
+Version 0.8.0 and later require Node.js 22 or newer to run the plugin.
+
 Simplest example: you can detect supported browsers on client-side.
 
 1. Create `.browserslistrc` config, for example like this:
