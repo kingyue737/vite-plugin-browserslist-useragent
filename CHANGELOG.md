@@ -1,5 +1,30 @@
 # Changelog
 
+<a name="0.8.0"></a>
+## 0.8.0 (2026-12-28)
+
+### Changed
+
+- 🔧 Build with TypeScript 7 and require Node.js 22 for browserslist-useragent-regexp v5 [[3055047](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/3055047dd0daa299de04f8ae8e73f21ca649015e)]
+- ⬆️ Upgrade all non-major dependencies [[965f81b](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/965f81be6caf1a24967cc23f5838fa0659dda3f6)]
+- ⬆️ Upgrade dependency browserslist-useragent-regexp to v5 [[ab940aa](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/ab940aa0f7e8f6c9db9eb88d9da3d1d8a093777b)]
+- ⬆️ Upgrade dependency node to v26 [[a216ed1](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/a216ed1f30d5812abe8712a9980b25593be4fb21)]
+- ⬆️ Upgrade dependency tsup to v9 [[d095277](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/d095277f4461d6d6fce6f78109d2569ea4d06415)]
+- ⬆️ Upgrade pnpm to v12 [[8af3136](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/8af313695206768135ffc438e4cb46ea695507bb)]
+- ⬆️ Upgrade dependency bumpp to v12 [[2c9e82a](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/2c9e82a3b65d965c9579c304dcbc7d79d2c8b43a)]
+- ⬆️ Upgrade actions/setup-node action to v7 [[2ba1e5a](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/2ba1e5ac04dd6065e30f43f1db6e7043e60a9d13)]
+- ⬆️ Upgrade dependency typescript to v7 [[156a677](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/156a677721cab8a30b5dc5cb733dffd7532dfdab)]
+- ⬆️ Upgrade actions/checkout action to v7 [[6bc02b2](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/6bc02b22b6a80563c026d292e2dd12790956128f)]
+- ⬆️ Upgrade dependency releaselog to v8 [[3089525](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/30895259990cd32e4114e9a80cd867df5c47f5f0)]
+- ⬆️ Upgrade pnpm to v11 [[ee206ae](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/ee206aeeae47e93a69436683ec4bf929e4026a10)]
+- ⬆️ Upgrade softprops/action-gh-release action to v3 [[0a87e1d](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/0a87e1d71f475a14423fc87df7375c1fdcf58b3a)]
+- ⬆️ Upgrade pnpm/action-setup action to v6 [[cd04018](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/cd0401885d3f0ee6b76f266998fa6ea2c6781f29)]
+- ⬆️ Upgrade dependency typescript to v6 [[e8926f7](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/e8926f7b6c069c855a17066beda187f58cec1f66)]
+- ⬆️ Upgrade pnpm/action-setup action to v5 [[b5f5254](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/b5f52541efb37915907b2fb58b1f3292e75a9a2b)]
+- ⬆️ Upgrade dependency bumpp to ^11.0.1 [[38410ce](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/38410ceefbabbab6c90dd0e5c8e23c99aa4196e9)]
+- ⬆️ Upgrade dependency bumpp to v11 [[531b2aa](https://github.com/kingyue737/vite-plugin-browserslist-useragent/commit/531b2aa65f6f8e354ba750d1331f6285a2b19490)]
+
+
 <a name="0.7.0"></a>
 ## 0.7.0 (2026-03-13)
 
